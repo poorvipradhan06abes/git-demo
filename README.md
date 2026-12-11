@@ -1,1 +1,1 @@
-it is a, not demo project 1
+it is a demo project 1
